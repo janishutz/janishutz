@@ -138,7 +138,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="138.95"
+          width="138.94"
           height="8"
           fill="#3D6117"
         />
@@ -146,7 +146,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="138.95"
+          x="138.94"
           y="0"
           width="42.94"
           height="8"
@@ -156,7 +156,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="181.89"
+          x="181.88"
           y="0"
           width="19.88"
           height="8"
@@ -166,7 +166,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="201.76999999999998"
+          x="201.76"
           y="0"
           width="18.29"
           height="8"
@@ -176,7 +176,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="220.05999999999997"
+          x="220.04999999999998"
           y="0"
           width="10.45"
           height="8"
@@ -186,7 +186,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="230.50999999999996"
+          x="230.49999999999997"
           y="0"
           width="19.66"
           height="8"
@@ -196,9 +196,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="240.16999999999996"
+          x="240.15999999999997"
           y="0"
-          width="13.05"
+          width="13.06"
           height="8"
           fill="#00ADD8"
         />
@@ -246,7 +246,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#41b883" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Vue 17.18%
+        Vue 17.17%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
