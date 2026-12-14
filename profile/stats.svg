@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Janis Hutz&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 41, Total Commits  (last year) : 1991, Total PRs: 164, Total Issues: 173, Contributed to (last year): 38</desc>
+        <desc id="descId">Total Stars Earned: 41, Total Commits  (last year) : 1977, Total PRs: 164, Total Issues: 173, Contributed to (last year): 38</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 59.59595673523254;
+        stroke-dashoffset: 59.60259654009539;
       }
     }
   
